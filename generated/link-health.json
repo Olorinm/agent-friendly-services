@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-23T16:56:56.524Z",
+  "checked_at": "2026-11-30T17:55:02.986Z",
   "total": 1605,
-  "ok": 1500,
+  "ok": 1497,
   "inconclusive": 73,
-  "broken": 32,
+  "broken": 35,
   "results": [
     {
       "url": "https://about.gitlab.com/pricing/",
@@ -1991,9 +1991,9 @@
     },
     {
       "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": null,
+      "detail": "Hostname/IP does not match certificate's altnames: Host: datahelpdesk.worldbank.org. is not in the cert's altnames: DNS:*.uservoice.com, DNS:uservoice.dev",
       "accept": "*/*",
       "sources": [
         "world-bank-data:catalog.sources.docs.url",
@@ -2002,9 +2002,9 @@
     },
     {
       "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": null,
+      "detail": "Hostname/IP does not match certificate's altnames: Host: datahelpdesk.worldbank.org. is not in the cert's altnames: DNS:*.uservoice.com, DNS:uservoice.dev",
       "accept": "*/*",
       "sources": [
         "world-bank-data:catalog.sources.query.url"
@@ -4838,7 +4838,7 @@
       "url": "https://docs.mail.tm/",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:catalog.sources.docs.url",
@@ -4849,7 +4849,7 @@
       "url": "https://docs.mail.tm/api/accounts",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:catalog.sources.accounts.url"
@@ -4859,7 +4859,7 @@
       "url": "https://docs.mail.tm/api/messages",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:catalog.sources.messages.url"
@@ -4869,7 +4869,7 @@
       "url": "https://docs.mail.tm/getting-started/authentication",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:catalog.sources.authentication.url"
@@ -7586,7 +7586,7 @@
       "url": "https://geocode.maps.co/docs/endpoints/",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "geocode-maps-co:catalog.sources.endpoints.url"
@@ -7850,7 +7850,7 @@
       "url": "https://github.com/exa-labs/exa-mcp-server/blob/e9c3b0126a3373eb1aeaca162e84d0791ff4c7f7/src/tools/config.ts",
       "class": "ok",
       "status": 200,
-      "method": "HEAD",
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "exa:catalog.sources.mcp-fetch-config.url"
@@ -7858,9 +7858,9 @@
     },
     {
       "url": "https://github.com/exa-labs/exa-mcp-server/blob/e9c3b0126a3373eb1aeaca162e84d0791ff4c7f7/src/tools/webFetch.ts",
-      "class": "broken",
-      "status": 503,
-      "method": "GET",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "exa:catalog.sources.mcp-web-fetch.url"
@@ -8651,9 +8651,9 @@
     },
     {
       "url": "https://github.com/vbkotecha/agentservices-api/blob/a9a5fd8aa7ecb9910e4a291b4718aa659ea41fbe/docs/buyer-quickstart.md",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.sources.buyer-guide.url"
@@ -8661,9 +8661,9 @@
     },
     {
       "url": "https://github.com/vbkotecha/agentservices-api/blob/a9a5fd8aa7ecb9910e4a291b4718aa659ea41fbe/README.md",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.sources.readme.url"
@@ -8693,7 +8693,7 @@
       "url": "https://github.com/vbkotecha/agentservices-api/blob/main/docs/buyer-quickstart.md",
       "class": "ok",
       "status": 200,
-      "method": "HEAD",
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.routes.rest-api.docs"
@@ -9811,7 +9811,7 @@
       "url": "https://mail.tm/",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:homepage"
@@ -9821,7 +9821,7 @@
       "url": "https://mail.tm/en/faq/",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "mail-tm:catalog.sources.faq.url"
