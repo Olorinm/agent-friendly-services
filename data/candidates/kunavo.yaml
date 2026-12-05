@@ -1,0 +1,62 @@
+id: kunavo
+name: Kunavo
+category: ai-models
+homepage: https://kunavo.com
+summary: Independent hosted OpenAI-compatible model gateway with prepaid usage billing and per-key cost reporting.
+submitted_by: vendor
+catalog:
+  version: 1
+  classifications:
+    - ai-models/model-access
+  sources:
+    quickstart:
+      url: https://kunavo.com/docs/quickstart
+      checked_on: "2026-12-05"
+      kind: official_docs
+      notes: Documents account setup, API key creation and an OpenAI-compatible request example; this is a supplier claim, not a measured access result.
+    usage:
+      url: https://kunavo.com/docs/usage
+      checked_on: "2026-12-05"
+      kind: official_docs
+      notes: Documents per-key usage and cost exports. API usage queries are scoped to the calling key.
+    pricing:
+      url: https://kunavo.com/pricing
+      checked_on: "2026-12-05"
+      kind: official_site
+      notes: Published model prices vary; no rate or measured charge is copied into this candidate record.
+  routes:
+    - id: model-api
+      interface: api
+      maintainer: official
+      entry_url: https://api.kunavo.com/v1
+      docs: https://kunavo.com/docs/quickstart
+      evidence: [quickstart]
+      availability:
+        value: unknown
+        notes: The full current registration and activation path was not tested for this contribution.
+      personal_access:
+        value: unknown
+        notes: Public account and API documentation does not establish eligibility for a particular person or region.
+      auth:
+        value: api_key
+        evidence: [quickstart]
+      requirements:
+        platform_account:
+          value: required
+          evidence: [quickstart]
+        prepayment:
+          value: required
+          evidence: [quickstart, pricing]
+        payment_method:
+          value: unknown
+        company:
+          value: unknown
+        identity_verification:
+          value: unknown
+      notes: >-
+        Official is relative to Kunavo, an independent gateway, not an endorsement by model developers.
+        Request shape, model availability and billing depend on the selected model and account.
+        No authentication, model request, account signup or paid generation was performed for this contribution.
+  notes:
+    - Vendor-submitted by the Kunavo operator with AI assistance, using public documentation only.
+    - This is an untested candidate, not a leaderboard entry, M1 result or task-success claim.
