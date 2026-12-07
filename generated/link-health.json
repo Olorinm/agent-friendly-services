@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-30T17:55:02.986Z",
+  "checked_at": "2026-12-07T17:59:11.485Z",
   "total": 1605,
-  "ok": 1497,
-  "inconclusive": 73,
-  "broken": 35,
+  "ok": 1498,
+  "inconclusive": 76,
+  "broken": 31,
   "results": [
     {
       "url": "https://about.gitlab.com/pricing/",
@@ -778,9 +778,9 @@
     },
     {
       "url": "https://api.open-meteo.com/v1/forecast",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 400,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "open-meteo:catalog.routes.forecast-api.entry_url"
@@ -1212,9 +1212,9 @@
     },
     {
       "url": "https://archive-api.open-meteo.com/v1/archive",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 400,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "open-meteo:catalog.routes.archive-api.entry_url"
@@ -1891,7 +1891,7 @@
     {
       "url": "https://data-api.ecb.europa.eu/service/",
       "class": "broken",
-      "status": 404,
+      "status": 503,
       "method": "GET",
       "accept": "*/*",
       "sources": [
@@ -1991,9 +1991,9 @@
     },
     {
       "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation",
-      "class": "broken",
-      "status": null,
-      "detail": "Hostname/IP does not match certificate's altnames: Host: datahelpdesk.worldbank.org. is not in the cert's altnames: DNS:*.uservoice.com, DNS:uservoice.dev",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "world-bank-data:catalog.sources.docs.url",
@@ -2002,9 +2002,9 @@
     },
     {
       "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/898581-api-basic-call-structures",
-      "class": "broken",
-      "status": null,
-      "detail": "Hostname/IP does not match certificate's altnames: Host: datahelpdesk.worldbank.org. is not in the cert's altnames: DNS:*.uservoice.com, DNS:uservoice.dev",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "world-bank-data:catalog.sources.query.url"
@@ -7850,7 +7850,7 @@
       "url": "https://github.com/exa-labs/exa-mcp-server/blob/e9c3b0126a3373eb1aeaca162e84d0791ff4c7f7/src/tools/config.ts",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "exa:catalog.sources.mcp-fetch-config.url"
@@ -8651,9 +8651,9 @@
     },
     {
       "url": "https://github.com/vbkotecha/agentservices-api/blob/a9a5fd8aa7ecb9910e4a291b4718aa659ea41fbe/docs/buyer-quickstart.md",
-      "class": "broken",
-      "status": 503,
-      "method": "GET",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.sources.buyer-guide.url"
@@ -8661,9 +8661,9 @@
     },
     {
       "url": "https://github.com/vbkotecha/agentservices-api/blob/a9a5fd8aa7ecb9910e4a291b4718aa659ea41fbe/README.md",
-      "class": "broken",
-      "status": 503,
-      "method": "GET",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.sources.readme.url"
@@ -8693,7 +8693,7 @@
       "url": "https://github.com/vbkotecha/agentservices-api/blob/main/docs/buyer-quickstart.md",
       "class": "ok",
       "status": 200,
-      "method": "GET",
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "agentservices:catalog.routes.rest-api.docs"
@@ -10046,8 +10046,8 @@
     },
     {
       "url": "https://mcp.kiwi.com",
-      "class": "ok",
-      "status": 200,
+      "class": "inconclusive",
+      "status": 405,
       "method": "GET",
       "accept": "application/json, text/event-stream",
       "sources": [
