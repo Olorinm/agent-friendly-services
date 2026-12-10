@@ -1,0 +1,114 @@
+id: rixl
+name: Rixl
+category: developer-tools
+homepage: https://rixl.com/
+summary: >-
+  Unified media and cloud infrastructure for video transcoding, AVIF image optimization, feeds,
+  and analytics via REST API, OpenAPI, MCP server, and multi-language SDKs.
+submitted_by: vendor
+tags:
+  - media
+  - video
+  - images
+  - cdn
+  - openapi
+  - mcp
+entrypoints:
+  docs: https://developers.rixl.com/home/getting-started/overview
+  openapi: https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml
+  llms_txt: https://developers.rixl.com/llms.txt
+  pricing: https://developers.rixl.com/home/billing/subscription-plans
+  signup: https://dash.rixl.com/signup
+  sdks: https://developers.rixl.com/sdk
+  mcp_official: https://api.rixl.com/mcp
+  rate_limits: https://developers.rixl.com/home/developer/rate-limits
+  errors: https://developers.rixl.com/home/developer/error-handling
+catalog:
+  version: 1
+  classifications:
+    - developer-tools
+  sources:
+    homepage:
+      url: https://rixl.com/
+      checked_on: "2026-12-10"
+      kind: official_site
+    quick-start:
+      url: https://developers.rixl.com/home/getting-started/quick-start
+      checked_on: "2026-12-10"
+      kind: official_docs
+      notes: Documents signup, free storage allowance, API key usage via X-API-Key, and two-step video upload.
+    plans:
+      url: https://developers.rixl.com/home/billing/subscription-plans
+      checked_on: "2026-12-10"
+      kind: official_docs
+      notes: Documents the Free tier ($0/month, 50 GB video storage, 1 GB image storage, 3 team members, 100 API calls/hour).
+    error-handling:
+      url: https://developers.rixl.com/home/developer/error-handling
+      checked_on: "2026-12-10"
+      kind: official_docs
+    rate-limits:
+      url: https://developers.rixl.com/home/developer/rate-limits
+      checked_on: "2026-12-10"
+      kind: official_docs
+    security:
+      url: https://rixl.com/security
+      checked_on: "2026-12-10"
+      kind: official_site
+      notes: Documents policy-based access, rotatable API keys, and token revocation.
+    mcp-skills:
+      url: https://github.com/rixlhq/skills
+      checked_on: "2026-12-10"
+      kind: official_repo
+      notes: Official Rixl MCP skill repo documenting read-only MCP access at https://api.rixl.com/mcp with X-API-Key (mcp-readonly policy).
+    openapi:
+      url: https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml
+      checked_on: "2026-12-10"
+      kind: official_repo
+    terms:
+      url: https://rixl.com/terms
+      checked_on: "2026-12-10"
+      kind: official_site
+  routes:
+    - id: media-api
+      interface: api
+      maintainer: official
+      entry_url: https://api.rixl.com/
+      docs: https://developers.rixl.com/home/getting-started/quick-start
+      evidence: [quick-start, error-handling, rate-limits, openapi]
+      availability:
+        value: self_serve
+        evidence: [quick-start, plans]
+      personal_access:
+        value: unknown
+        notes: Published docs describe self-serve signup at dash.rixl.com/signup without credit card; actual account creation was not run for this record.
+      auth:
+        value: api_key
+        evidence: [quick-start, security]
+        notes: Server-side requests pass X-API-Key header; bearer tokens use Authorization header.
+      requirements:
+        platform_account:
+          value: required
+          evidence: [quick-start]
+        payment_method:
+          value: not_required
+          evidence: [quick-start, plans]
+    - id: media-mcp
+      interface: mcp
+      maintainer: official
+      entry_url: https://api.rixl.com/mcp
+      docs: https://github.com/rixlhq/skills
+      evidence: [mcp-skills]
+      availability:
+        value: self_serve
+        evidence: [mcp-skills]
+      auth:
+        value: api_key
+        evidence: [mcp-skills]
+        notes: Read-only MCP endpoint requiring a project API key with mcp-readonly policy.
+    - id: media-sdk
+      interface: sdk
+      maintainer: official
+      entry_url: https://developers.rixl.com/sdk
+      docs: https://developers.rixl.com/home/getting-started/quick-start
+      evidence: [quick-start]
+      notes: Official SDKs for JS/TS (@rixl/sdk, @rixl/media-react), Python, Go, Rust, PHP, Ruby, Java, C#, and Terraform.
