@@ -1,5 +1,5 @@
 id: rixl
-name: Rixl
+name: RIXL Media Cloud
 category: developer-tools
 homepage: https://rixl.com/
 summary: >-
@@ -59,7 +59,7 @@ catalog:
       url: https://github.com/rixlhq/skills
       checked_on: "2026-12-10"
       kind: official_repo
-      notes: Official Rixl MCP skill repo documenting read-only MCP access at https://api.rixl.com/mcp with X-API-Key (mcp-readonly policy).
+      notes: Official RIXL Media Cloud multi-platform plugins & skills repo for https://api.rixl.com/mcp (X-API-Key auth).
     openapi:
       url: https://raw.githubusercontent.com/rixlhq/openapi/main/openapi.yaml
       checked_on: "2026-12-10"
@@ -104,7 +104,7 @@ catalog:
       auth:
         value: api_key
         evidence: [mcp-skills]
-        notes: Read-only MCP endpoint requiring a project API key with mcp-readonly policy.
+        notes: Hosted Streamable HTTP MCP endpoint for video processing, adaptive HLS streaming, image optimization, feeds, and analytics.
     - id: media-sdk
       interface: sdk
       maintainer: official
