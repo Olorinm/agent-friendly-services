@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07T17:59:11.485Z",
+  "checked_at": "2026-12-15T00:00:09.788Z",
   "total": 1605,
-  "ok": 1498,
-  "inconclusive": 76,
+  "ok": 1492,
+  "inconclusive": 82,
   "broken": 31,
   "results": [
     {
@@ -1891,7 +1891,7 @@
     {
       "url": "https://data-api.ecb.europa.eu/service/",
       "class": "broken",
-      "status": 503,
+      "status": 404,
       "method": "GET",
       "accept": "*/*",
       "sources": [
@@ -7218,9 +7218,9 @@
     },
     {
       "url": "https://fastspring.com/",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 403,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "fastspring:homepage"
@@ -7268,8 +7268,8 @@
     },
     {
       "url": "https://finnhub.io/",
-      "class": "ok",
-      "status": 200,
+      "class": "inconclusive",
+      "status": 429,
       "method": "GET",
       "accept": "*/*",
       "sources": [
@@ -16095,9 +16095,9 @@
     },
     {
       "url": "https://www.pingxx.com/",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 403,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "pingxx:homepage"
@@ -16105,9 +16105,9 @@
     },
     {
       "url": "https://www.pingxx.com/api/%E8%AE%A4%E8%AF%81.html",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 403,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "pingxx:catalog.sources.testing.url",
@@ -16117,9 +16117,9 @@
     },
     {
       "url": "https://www.pingxx.com/docs/client/web.html",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 403,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "pingxx:entrypoints.docs",
@@ -16130,9 +16130,9 @@
     },
     {
       "url": "https://www.pingxx.com/wiki/alipayapps",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "inconclusive",
+      "status": 403,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "pingxx:catalog.sources.channels.url"
