@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-15T00:00:09.788Z",
+  "checked_at": "2026-12-21T06:08:11.200Z",
   "total": 1605,
-  "ok": 1492,
-  "inconclusive": 82,
-  "broken": 31,
+  "ok": 1485,
+  "inconclusive": 80,
+  "broken": 40,
   "results": [
     {
       "url": "https://about.gitlab.com/pricing/",
@@ -2644,7 +2644,7 @@
       "url": "https://developers.expediagroup.com/xap-apis/api/shopping-apis/flight-listings",
       "class": "ok",
       "status": 200,
-      "method": "HEAD",
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "expedia-xap-flights:catalog.sources.flights.url",
@@ -2656,7 +2656,7 @@
       "url": "https://developers.expediagroup.com/xap-apis/api/start-guide/getting-started",
       "class": "ok",
       "status": 200,
-      "method": "HEAD",
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "expedia-xap-flights:homepage",
@@ -7218,9 +7218,9 @@
     },
     {
       "url": "https://fastspring.com/",
-      "class": "inconclusive",
-      "status": 403,
-      "method": "GET",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "*/*",
       "sources": [
         "fastspring:homepage"
@@ -7248,9 +7248,9 @@
     },
     {
       "url": "https://financialmodelingprep.com/mcp",
-      "class": "inconclusive",
-      "status": 401,
-      "method": "GET",
+      "class": "ok",
+      "status": 200,
+      "method": "HEAD",
       "accept": "application/json, text/event-stream",
       "sources": [
         "fmp:catalog.routes.data-mcp.entry_url"
@@ -7268,8 +7268,8 @@
     },
     {
       "url": "https://finnhub.io/",
-      "class": "inconclusive",
-      "status": 429,
+      "class": "ok",
+      "status": 200,
       "method": "GET",
       "accept": "*/*",
       "sources": [
@@ -7278,8 +7278,8 @@
     },
     {
       "url": "https://finnhub.io/docs/api/quote",
-      "class": "ok",
-      "status": 200,
+      "class": "inconclusive",
+      "status": 429,
       "method": "GET",
       "accept": "*/*",
       "sources": [
@@ -11248,9 +11248,9 @@
     },
     {
       "url": "https://paas.build",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:homepage"
@@ -11258,9 +11258,9 @@
     },
     {
       "url": "https://paas.build/accept-payments-without-a-company",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:checks.self_serve_signup.evidence",
@@ -11269,9 +11269,9 @@
     },
     {
       "url": "https://paas.build/agents",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:entrypoints.docs",
@@ -11280,9 +11280,9 @@
     },
     {
       "url": "https://paas.build/llms.txt",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:entrypoints.llms_txt"
@@ -11290,9 +11290,9 @@
     },
     {
       "url": "https://paas.build/mcp",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "application/json, text/event-stream",
       "sources": [
         "paas-build:entrypoints.mcp_official",
@@ -11302,9 +11302,9 @@
     },
     {
       "url": "https://paas.build/openapi.json",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:entrypoints.api_reference",
@@ -11316,9 +11316,9 @@
     },
     {
       "url": "https://paas.build/pricing",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:entrypoints.pricing",
@@ -11328,9 +11328,9 @@
     },
     {
       "url": "https://paas.build/SKILL.md",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:entrypoints.agent_docs",
@@ -11344,9 +11344,9 @@
     },
     {
       "url": "https://paas.build/what-is-progressive-kyb",
-      "class": "ok",
-      "status": 200,
-      "method": "HEAD",
+      "class": "broken",
+      "status": 503,
+      "method": "GET",
       "accept": "*/*",
       "sources": [
         "paas-build:checks.self_serve_paid_upgrade.evidence"
