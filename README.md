@@ -45,6 +45,7 @@ English | [简体中文](./README.zh-CN.md)
 | [Exa](./generated/services.md#exa) | **100%** (5/5) | $0.01 | [MCP](https://mcp.exa.ai/mcp) | ✅ |
 | [Firecrawl](./generated/services.md#firecrawl) | **100%** (3/3) | $0.01 | [API](https://api.firecrawl.dev/v2/search) | ✅ |
 | [Exa](./generated/services.md#exa) | **0%** (0/1) | — | [API](https://exa.ai/docs/reference/search) | ❌ |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium | - | - |
 
 ### Web Content Extraction [→](./generated/directory.md#services-search-scraping-web-extraction)
 
