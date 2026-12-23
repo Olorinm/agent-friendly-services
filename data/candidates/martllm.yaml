@@ -1,0 +1,122 @@
+id: martllm
+name: MartLLM
+category: ai-models
+homepage: https://martllm.com/
+summary: Open model market behind one OpenAI- and Anthropic-compatible API and a hosted MCP server, with live price listing and a per-request hard cost cap.
+submitted_by: vendor
+tags:
+  - llm-api
+  - media-generation
+  - model-routing
+  - protocol-compatibility
+  - cost-cap
+catalog:
+  version: 1
+  classifications:
+    - ai-models/model-access
+    - ai-models/image-generation
+    - ai-models/video-generation
+    - ai-models/speech-synthesis
+  sources:
+    quickstart:
+      url: https://martllm.com/docs/mcp
+      checked_on: '2026-12-23'
+      kind: official_docs
+      notes: Documents the hosted endpoint, key creation in the dashboard and the keyless inspection endpoint. The publisher's own setup guide; not this directory's test result.
+    pricing:
+      url: https://martllm.com/pricing
+      checked_on: '2026-12-23'
+      kind: official_site
+      notes: Prepaid credit, no free tier. Card top-ups carry 5.5% + $0.50; a request costs the price of the offer that served it, with no fee on top of the price shown.
+    terms:
+      url: https://martllm.com/terms
+      checked_on: '2026-12-23'
+      kind: official_site
+      notes: Service terms; not read in full for this record, so eligibility conditions beyond ordinary adult agreement are unknown.
+    capabilities:
+      url: https://api.martllm.com/mcp/public
+      checked_on: '2026-12-23'
+      kind: official_site
+      notes: Keyless read-only endpoint. Answers initialize and tools_list without a key; a plain GET returns 405, which is normal for Streamable HTTP.
+  routes:
+    - id: model-api
+      interface: api
+      maintainer: official
+      entry_url: https://api.martllm.com/mcp
+      docs: https://martllm.com/docs/mcp
+      evidence: [quickstart, capabilities]
+      availability:
+        value: self_serve
+        evidence: [quickstart]
+        notes: Key creation is documented as self-service in the dashboard.
+      personal_access:
+        value: documented
+        evidence: [quickstart, pricing]
+        notes: Ordinary person can register and prepay; no company, invite or application step documented.
+      auth:
+        value: api_key
+        evidence: [quickstart]
+        notes: Bearer API key. The same address also accepts OAuth 2.1 for interactive clients.
+      requirements:
+        platform_account:
+          value: required
+          evidence: [quickstart]
+        company:
+          value: not_required
+          evidence: [quickstart]
+        identity_verification:
+          value: unknown
+        payment_method:
+          value: required
+          evidence: [pricing]
+          notes: Prepaid balance is required before any generation; no free allowance documented.
+        prepayment:
+          value: required
+          evidence: [pricing]
+          notes: Prepaid; card top-up fee 5.5% + $0.50. Minimum funding not established here.
+      capabilities:
+        models.infer:
+          value: documented
+          evidence: [capabilities]
+        images.generate:
+          value: documented
+          evidence: [capabilities]
+        video.generate:
+          value: documented
+          evidence: [capabilities]
+        speech.synthesize:
+          value: documented
+          evidence: [capabilities]
+      notes: >-
+        Tool list is readable without a key at the public endpoint, which is how these capabilities were
+        seen rather than inferred from prose. A quote returns the hard maximum cost of one concrete request
+        and the generation call runs inside it; nothing in the protocol forces a confirmation, so the quote
+        is the guard. No signup, authentication or generation was performed for this record.
+    - id: model-mcp
+      interface: mcp
+      maintainer: official
+      entry_url: https://api.martllm.com/mcp/connect
+      docs: https://martllm.com/docs/mcp
+      evidence: [quickstart]
+      via: model-api
+      auth:
+        value: oauth
+        evidence: [quickstart]
+      personal_access:
+        value: documented
+        evidence: [quickstart]
+      notes: >-
+        OAuth 2.1 door for interactive clients on the same account and plan. A bare request answers 401 with
+        resource_metadata at /.well-known/oauth-protected-resource/mcp/connect; no OAuth flow was completed here.
+  notes:
+    - >-
+      Vendor contribution, reviewed from public sources only on 2026-12-23. Nothing below is a directory test result.
+    - >-
+      Published in the Official MCP Registry as com.martllm/mcp (v1.1.0) with a verified GitHub repository,
+      which establishes ownership rather than eligibility or capability for this directory.
+    - >-
+      Free-tier absence and the 5.5% + $0.50 card fee come from the vendor pricing page. Comparison with
+      subscription gateways at equal model and settings was not performed, so no cost ranking is claimed.
+    - >-
+      The keyless endpoint exposes the tool surface and price catalogue, not generation: a paid call needs
+      a key, so end-to-end task success remains untested here.
