@@ -27,7 +27,7 @@ catalog:
       url: https://martllm.com/pricing
       checked_on: '2026-12-23'
       kind: official_site
-      notes: Prepaid credit, no free tier. Card top-ups carry 5.5% + $0.50; requests themselves carry no MartLLM fee and cost what the upstream provider charged.
+      notes: Prepaid credit, no free tier. Card top-ups carry 5.5% + $0.50; a request costs the price of the offer that served it, with no fee on top of the price shown.
     terms:
       url: https://martllm.com/terms
       checked_on: '2026-12-23'
